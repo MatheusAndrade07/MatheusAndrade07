@@ -13,7 +13,7 @@ Desenvolvedor Back-End com **1 ano e 5 meses de experiência profissional** em d
 
 Sou técnico em Desenvolvimento de Sistemas pelo SENAI e estudante de Ciência da Computação. Tenho experiência com soluções internas de engenharia e desenvolvo projetos independentes voltados a APIs REST, bancos de dados, regras de negócio e qualidade de software.
 
-Busco oportunidades em desenvolvimento Back-End .NET em aplicações web, automação ou jogos. Nos projetos abaixo, trabalhei com controle de concorrência, autorização por perfil e integrações em tempo real.
+Busco oportunidades como desenvolvedor Back-End .NET. Nos projetos abaixo, trabalhei com controle de concorrência, autorização por perfil e integrações em tempo real.
 
 ## Stack tecnológica
 
