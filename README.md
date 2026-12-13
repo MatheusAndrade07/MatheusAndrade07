@@ -67,8 +67,6 @@ Prática em projetos pessoais com autorização por perfis via JWT, Azure SQL Da
   <img width="480" src="./assets/linguagens.svg" alt="Distribuição por bytes das linguagens nos repositórios públicos" />
 </div>
 
-Percentuais de código por linguagem nos meus repositórios públicos, atualizados diariamente.
-
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:311B92,50:512BD4,100:8B5CF6&amp;height=100&amp;section=footer" alt="" />
 </div>
