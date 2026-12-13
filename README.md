@@ -24,7 +24,6 @@ Busco oportunidades em desenvolvimento Back-End .NET em aplicações web, automa
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-4338CA?style=for-the-badge)
 ![EF Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-4338CA?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 **Bancos de dados**
 
@@ -68,7 +67,7 @@ Prática em projetos pessoais com autorização por perfis via JWT, Azure SQL Da
   <img width="480" src="./assets/linguagens.svg" alt="Distribuição por bytes das linguagens nos repositórios públicos" />
 </div>
 
-O [GitHub Actions](https://github.com/MatheusAndrade07/MatheusAndrade07/actions/workflows/linguagens.yml) recalcula o cartão diariamente com os bytes por linguagem informados pelo GitHub. A conta usa os repositórios públicos próprios e exclui este README de perfil e os forks.
+Percentuais de código por linguagem nos meus repositórios públicos, atualizados diariamente.
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:311B92,50:512BD4,100:8B5CF6&amp;height=100&amp;section=footer" alt="" />
