@@ -3,7 +3,7 @@
 
   <a href="https://matheus-andrade-pompermayer-dev.netlify.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-512BD4?style=for-the-badge&amp;logo=netlify&amp;logoColor=white" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/matheusandradepompermayer/"><img src="https://img.shields.io/badge/LinkedIn-512BD4?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Curr%C3%ADculo-Em_atualiza%C3%A7%C3%A3o-475569?style=for-the-badge" alt="Currículo em atualização" />
+  <a href="https://matheus-andrade-pompermayer-dev.netlify.app/MatheusAndradePompermayerCurriculo.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-512BD4?style=for-the-badge" alt="Currículo em PDF" /></a>
   <img src="https://img.shields.io/badge/Linhares%20%7C%20ES-Brasil-512BD4?style=for-the-badge" alt="Linhares, Espírito Santo, Brasil" />
 </div>
 
